@@ -12,6 +12,7 @@
 ## Rules
 
 - `.codex/rules/` 配下の各 Markdown は参照スタブであり、実体は `../portfolio/.codex/rules/` にある。
+- テストと目検の分担は、共有元 `../portfolio/.codex/skills/review/SKILL.md` の自動テスト優先方針に従う。機械的に判定できる確認は自動化し、目検は自動化できず人の判断が重要な項目に限る。
 - 着手前に `../portfolio/.codex/rules/` のうち、作業内容に関係するルールを確認する。
 - `main` へ直接コミットせず、Issue に対応するトピックブランチで作業する。
 - Next.js の build 前後で生成物を削除する場合、削除してよい対象は `.next*` に一致するものだけに限定する。Windows/OneDrive の `EPERM` が出る場合は、対象を `.next*` に限定したうえで読み取り専用属性を外してから削除し、削除した対象を作業報告に明記する。
